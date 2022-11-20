@@ -1,9 +1,9 @@
 With respect to the SWOT analysis of the project which will be beneficial in developing a Strategic plan and also helps in facilitating the Strengths and weaknesses of the project. Below are the components of SWOT analysis.
-•	Strengths 
+•	**Strengths** 
 Strength is what reflects the projects uniqueness and how it can challenge the products which are already available in the market. Our project strength is user friendly Interface, online delivery options, booking an appointment for a particular doctor and Discounts on some medicines and also for regular customers. Having a good user interface is really important as our project needs to attract lots of customers through the ease of using the website. So, we are looking forward to build a very good user experience for our Customers.
-•	Weaknesses
+•	**Weaknesses**
 Weaknesses for our product will be unavailability of some medicines and doctors. Sometimes the problem which a common man faces would be a serious issue, but if the user tries to order the medicines without proper knowledge of the problem (or illness) he/she is going through will be very difficult ti handle with online Pharmacy option. Additionally, there should be an active internet connection to access our website which is kind of drawback.
-•	Opportunities
+•	**Opportunities**
 The scope or opportunity of this project is very soaring as all the facilities are moving to an online mode since the pandemic and having medicines available online on 24*7 basis will be a lot of benefit for the common people. With the help of our platform even doctors can have a detailed online treatment with their patients and track their health conditions etc. In-turn will somewhat reduce the spread of any disease.  
-•	Threats
+•	**Threats**
 The threats for our project would be online intruding or hacking the payment system. In this case the organization will be in a loss. Furthermore, there are some illnesses or diseases which require a doctor to consult the patient physically. So in this case if the patient is not willing to consult a Doctor and just try to order the medicines from our website based on online searches and online consultancy, then it might cause some serious problems to their health.
